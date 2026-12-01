@@ -1,0 +1,19 @@
+@charset "UTF-8";
+*  {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ol, ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+img {
+  vertical-align: middle;
+}
+body {
+  line-height: 1;
+}
